@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leave a Review - MadeNearby</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec6d13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221810",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2c221b",
+                        "text-main-light": "#181411",
+                        "text-main-dark": "#ffffff",
+                        "text-sub-light": "#897261",
+                        "text-sub-dark": "#b09e90",
+                        "border-light": "#e6e0db",
+                        "border-dark": "#4a3b32",
+                        "gold": "#ffb700",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .filled-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .outlined-icon {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-text-main-light dark:text-text-main-dark selection:bg-primary/20">
+<!-- Main Container -->
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark overflow-x-hidden shadow-xl shadow-black/5">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-4 py-4 sticky top-0 z-20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-text-main-light dark:text-text-main-dark">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">
+                Write a Review
+            </h1>
+</header>
+<!-- Content Area -->
+<main class="flex-1 flex flex-col px-6 pt-4 pb-24">
+<!-- HeadlineText -->
+<div class="flex flex-col items-center justify-center py-6 animate-fade-in-up">
+<div class="size-16 rounded-2xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark flex items-center justify-center mb-6 shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl">local_mall</span>
+</div>
+<h2 class="text-2xl md:text-[28px] font-bold leading-tight text-center mb-2 tracking-tight">
+                    Rate your Experience
+                </h2>
+<p class="text-text-sub-light dark:text-text-sub-dark text-sm text-center font-normal max-w-[280px]">
+                    How was your order from <span class="text-primary font-medium">Clay &amp; Co.</span>?
+                </p>
+</div>
+<!-- ReactionBar (Gold Stars) -->
+<div class="flex flex-col items-center justify-center py-4 mb-8">
+<div class="flex items-center gap-3 md:gap-4">
+<button class="group transition-transform hover:scale-110 focus:outline-none">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-gold filled-icon drop-shadow-sm">star</span>
+</button>
+<button class="group transition-transform hover:scale-110 focus:outline-none">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-gold filled-icon drop-shadow-sm">star</span>
+</button>
+<button class="group transition-transform hover:scale-110 focus:outline-none">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-gold filled-icon drop-shadow-sm">star</span>
+</button>
+<button class="group transition-transform hover:scale-110 focus:outline-none">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-gold filled-icon drop-shadow-sm">star</span>
+</button>
+<button class="group transition-transform hover:scale-110 focus:outline-none">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-border-light dark:text-border-dark hover:text-gold hover:filled-icon transition-colors duration-200">star</span>
+</button>
+</div>
+<span class="mt-4 text-sm font-medium text-text-sub-light dark:text-text-sub-dark">Good</span>
+</div>
+<!-- TextField -->
+<div class="w-full mb-4">
+<label class="flex flex-col flex-1 group">
+<span class="sr-only">Write a review</span>
+<div class="relative">
+<textarea class="form-textarea w-full min-h-[160px] resize-none rounded-2xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-main-light dark:text-text-main-dark placeholder:text-text-sub-light/60 dark:placeholder:text-text-sub-dark/60 p-5 text-base font-normal leading-relaxed focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200 ease-in-out shadow-sm" placeholder="Write a review (optional). Tell us what you loved about the product..."></textarea>
+<!-- Decorative icon inside textarea -->
+<div class="absolute bottom-4 right-4 text-text-sub-light/30 dark:text-text-sub-dark/30 pointer-events-none">
+<span class="material-symbols-outlined text-xl">edit</span>
+</div>
+</div>
+</label>
+</div>
+<!-- Helper/Link -->
+<div class="flex justify-center mb-auto">
+<button class="text-sm font-medium text-primary hover:text-primary/80 transition-colors">
+                    Add photos
+                </button>
+</div>
+</main>
+<!-- SingleButton (Sticky Bottom) -->
+<div class="fixed bottom-0 left-0 right-0 p-4 pb-6 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark z-10 w-full max-w-md mx-auto flex justify-center pointer-events-none">
+<button class="pointer-events-auto w-full cursor-pointer flex items-center justify-center rounded-full h-14 px-8 bg-primary text-white text-[17px] font-bold leading-normal tracking-wide hover:bg-orange-600 active:scale-[0.98] transition-all shadow-lg shadow-orange-500/25">
+                Submit Review
+            </button>
+</div>
+</div>
+</body></html>

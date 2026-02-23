@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisan Order Management</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ec6d13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221810",
+              "card-light": "#ffffff",
+              "card-dark": "#2d231b",
+              "text-main": "#181411",
+              "text-secondary": "#897261",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-gray-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm p-4 pb-2 justify-between border-b border-gray-200 dark:border-gray-800">
+<div class="text-text-main dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-text-main dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Order Management</h2>
+<div class="flex w-12 items-center justify-center rounded-full size-12 hover:bg-black/5 dark:hover:bg-white/10 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">filter_list</span>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto pb-20">
+<!-- New Orders Section -->
+<div class="flex flex-col">
+<div class="flex items-center justify-between px-4 pb-2 pt-6">
+<h3 class="text-text-main dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">New Orders</h3>
+<span class="bg-primary/20 text-primary px-3 py-1 rounded-full text-xs font-bold">2 Pending</span>
+</div>
+<!-- Card 1 -->
+<div class="p-4 pt-2">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-card-light dark:bg-card-dark overflow-hidden transition-transform active:scale-[0.99]">
+<!-- Image & Header -->
+<div class="relative w-full h-40 bg-center bg-no-repeat bg-cover" data-alt="Handwoven basket and clay pot on a wooden table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMGyICrjDj0C7h7BTNZHM4g-Tf4A9q2ircX2JVyMw3Ur1vjFYnuZ7iqB6LNQWDwEgWNzj9_tXu5l66b32PMsok_bHsDcRQvDQTiEuNl5eq7t14GddNjJeupYK9ITKvVbMCxJEMGKWKGVkjV9Odro-7TbNCJcTa_Yga2R-qVR6_qM2FkD66PvFBLjUZi_4mcT-XZ2d6DvwAwtD7mXEubD8M42dfurd26zs-IZuHhJjPkRHTRX98PX0XLisy8nhigU7qtOzSs-2qMzbx");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 text-white">
+<p class="text-xs font-medium uppercase tracking-wider opacity-90">Order #1024</p>
+<p class="text-2xl font-bold">$45.00</p>
+</div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 2m ago
+                            </div>
+</div>
+<!-- Content -->
+<div class="flex flex-col gap-4 p-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-start justify-between">
+<h4 class="text-text-main dark:text-white text-lg font-bold">Sarah Jenkins</h4>
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-500">chat_bubble</span>
+</div>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-relaxed">
+                                    1x Handwoven Basket, 1x Clay Pot
+                                </p>
+</div>
+<!-- Large Buttons for Easy Workshop Use -->
+<div class="grid grid-cols-2 gap-3 mt-2">
+<button class="flex h-12 items-center justify-center rounded-lg bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 font-bold text-base hover:bg-red-200 dark:hover:bg-red-900/50 transition-colors">
+                                    Decline
+                                </button>
+<button class="flex h-12 items-center justify-center rounded-lg bg-green-600 text-white font-bold text-base shadow-lg shadow-green-600/20 hover:bg-green-700 transition-colors">
+                                    Accept
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-4 pt-0">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-card-light dark:bg-card-dark overflow-hidden transition-transform active:scale-[0.99]">
+<div class="relative w-full h-40 bg-center bg-no-repeat bg-cover" data-alt="Oak coffee table in a modern living room" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANY17oUclKK_-D6dcMa6SnsQu9vTLBRkFp41RUBD7NzUye36MopqyLJIcUf9GksHj1cEe3RU0gfpo4oynRmOnEXlaz8t2ndYFNcC4AGuhqJ38QQ55Z3pXfNkwCloopTy4mpWMfJ0h45FapsIMUlOWXnIOuhXugap33ZyrrC0lH0Nr8BSoxi8PERvhNWGiEQ0mMTatkEvXPpO0MgcWvEB4CCMzvCF3434oeh0JYXW-1-bY7nG5FzA2aHyYG_nk1_Z06WMBVw8EgRDbL");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 text-white">
+<p class="text-xs font-medium uppercase tracking-wider opacity-90">Order #1023</p>
+<p class="text-2xl font-bold">$120.00</p>
+</div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 15m ago
+                            </div>
+</div>
+<div class="flex flex-col gap-4 p-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-start justify-between">
+<h4 class="text-text-main dark:text-white text-lg font-bold">Mike Ross</h4>
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-500">chat_bubble</span>
+</div>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-relaxed">
+                                    1x Custom Oak Coffee Table
+                                </p>
+</div>
+<div class="grid grid-cols-2 gap-3 mt-2">
+<button class="flex h-12 items-center justify-center rounded-lg bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 font-bold text-base hover:bg-red-200 dark:hover:bg-red-900/50 transition-colors">
+                                    Decline
+                                </button>
+<button class="flex h-12 items-center justify-center rounded-lg bg-green-600 text-white font-bold text-base shadow-lg shadow-green-600/20 hover:bg-green-700 transition-colors">
+                                    Accept
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Orders Section -->
+<div class="flex flex-col mt-4">
+<div class="flex items-center justify-between px-4 pb-2 pt-4 border-t border-gray-100 dark:border-gray-800">
+<h3 class="text-text-main dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Active Orders</h3>
+</div>
+<!-- Active Card 1 -->
+<div class="p-4 pt-2">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-card-light dark:bg-card-dark overflow-hidden">
+<div class="flex flex-row p-4 gap-4">
+<div class="w-20 h-20 rounded-lg bg-center bg-cover shrink-0" data-alt="Blue ceramic vase set on a shelf" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-srQo_86oGr3lYGA7cEvZMiyt3008R-DLvuFlr5z7Rg0eONxP5Z9Ml6QsWHNhMCwQ1SMkd7CRz3qvpxEBdOb78ZdDnDSYXeoS2YEqvFSW6QxZ72lwcS4uA8F5nWmcVCMX9GyMBZk7OXEFshyB4Ios8cmQJJAYSvCcaPfZrzGsa4PJQ0s_IIJMkKzEm3fSmXXF3ccSqOZ8y8GAuADtazjzskPNy1wVIdjY5Lup9ZVL-b6uxMrzRAICT0mjvUsh02Z7qh4Dx6xOnapY");'></div>
+<div class="flex flex-col flex-1 justify-center">
+<div class="flex justify-between items-start">
+<h4 class="text-text-main dark:text-white text-base font-bold">Order #1020</h4>
+<span class="text-primary font-bold text-sm">$85.00</span>
+</div>
+<p class="text-text-secondary dark:text-gray-400 text-sm mt-1">Jessica Pearson</p>
+<p class="text-xs text-text-secondary/80 dark:text-gray-500 mt-0.5">3x Ceramic Vases</p>
+</div>
+</div>
+<!-- Status Dropdown Area -->
+<div class="px-4 pb-4 pt-0">
+<div class="relative w-full">
+<select class="w-full appearance-none bg-background-light dark:bg-background-dark text-text-main dark:text-white border border-gray-200 dark:border-gray-700 rounded-lg pl-4 pr-10 py-3 font-medium focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent cursor-pointer">
+<option selected="" value="preparing">Preparing Order</option>
+<option value="polishing">Polishing &amp; Finishing</option>
+<option value="ready">Ready for Pickup</option>
+<option value="shipped">Shipped</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-text-secondary dark:text-gray-400">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Card 2 -->
+<div class="p-4 pt-0">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-card-light dark:bg-card-dark overflow-hidden">
+<div class="flex flex-row p-4 gap-4">
+<div class="w-20 h-20 rounded-lg bg-center bg-cover shrink-0" data-alt="Leather wallet on wooden desk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvS5Fdn7X-Af_YiZ5XeQRF75PELabNyLjpVvpAFwuB6d8hBRoly7MIy8MFfM0T4XlPv2n-FvpZRsVGV3bS8mqoaZVEeFZFz0A_UNfYj-jC7e-axZnUVExT3d9FYVfKJ8MSAQi1NGHso6Qde0kgkSFWWZOg9WpVQNPnrgeaa4WdhmF4dRfLSDGVzwGB2bB09XEjytbvCGS25C1m5FEaUTZ_iIzJBsUIM3n6ly1M8N2WiHwQPC2QY450bWh2tbzvioEW4uQ3QhuNyZeH");'></div>
+<div class="flex flex-col flex-1 justify-center">
+<div class="flex justify-between items-start">
+<h4 class="text-text-main dark:text-white text-base font-bold">Order #1018</h4>
+<span class="text-primary font-bold text-sm">$60.00</span>
+</div>
+<p class="text-text-secondary dark:text-gray-400 text-sm mt-1">Harvey Specter</p>
+<p class="text-xs text-text-secondary/80 dark:text-gray-500 mt-0.5">1x Leather Wallet</p>
+</div>
+</div>
+<!-- Status Dropdown Area -->
+<div class="px-4 pb-4 pt-0">
+<div class="relative w-full">
+<select class="w-full appearance-none bg-green-50 dark:bg-green-900/20 text-green-800 dark:text-green-300 border border-green-200 dark:border-green-800 rounded-lg pl-4 pr-10 py-3 font-medium focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent cursor-pointer">
+<option value="preparing">Preparing Order</option>
+<option value="polishing">Polishing &amp; Finishing</option>
+<option selected="" value="ready">Ready for Pickup</option>
+<option value="shipped">Shipped</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-green-700 dark:text-green-400">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Quick Action or Navigation (Optional but adds to app feel) -->
+<div class="fixed bottom-6 right-6">
+<button class="flex items-center justify-center size-14 rounded-full bg-primary text-white shadow-xl shadow-primary/40 hover:bg-primary/90 transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-2xl">qr_code_scanner</span>
+</button>
+</div>
+</div>
+</body></html>

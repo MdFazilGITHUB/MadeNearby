@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MadeNearby - Reject Order</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#c9391d",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211411",
+              "surface-light": "#ffffff",
+              "surface-dark": "#2f1f1c", // Slightly lighter than background-dark for cards/inputs
+              "border-light": "#e5dddc",
+              "border-dark": "#4a3a38",
+              "text-main": "#171211",
+              "text-secondary": "#876a64",
+            },
+            fontFamily: {
+              "display": ["Lexend", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>/* Custom radio button styling to match the provided svg style */
+.custom-radio:checked {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC5b-_PsgqIIG5OLxmYJc9yXUAtcTlqkYLm1gTje5FirDZ6aKJl2KAF789y3uG5KM6_K1PIqdAdqdcrO-EnZBeYlqzWfJr1KKBwsVK5LlMV1wq6Oa_T1B3WQfXebVD3LC5FyNET7DcRcvWSy3ndAfHT-VqJzMURZEi6hXtD_KzU7tHEePIvTcsZRj8uRQTG2ec0bbh_nE_EB_2XbyBuAsnEPvjXxzxqf2zLAs1wvv5L_Kl-B0cWEFe29RKkfVT-caEFvR5RbJvuXddR);
+    border-color: #c9391d
+    }
+.dark .custom-radio:checked {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDbZJJXM3RZMYHhnFd21kmQ7rK4SsGt814cXMALb6O1sVuaGV8cWpft59F7-F26XxJnVVeGtAB9KEKBIb_9vn1qMgQ-Tog47o2aTJFMLI2qWt12bUQZTwr6tSM4ZUZOejMu5Vn4qgf_2AdXKfq_B5-Kix3Zm_iMNoTLHADcgoPRHhrQC0j6Vd6-trLGdQq_c9Nvr_kPj-D97Nm1OUu_K6ra2TxxGx9wQCdQy3a72okkBv6lXzSG7pSD6qXHW7APtca9OpM_lgs6mCEZ);
+    border-color: #c9391d
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased selection:bg-primary/20">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-2xl shadow-black/5 bg-background-light dark:bg-background-dark">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 flex items-center justify-between bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md p-4 pb-2 transition-colors duration-300">
+<button aria-label="Go back" class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-text-main dark:text-white">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-text-main dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Reject Order</h2>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-2 flex flex-col">
+<!-- Headline -->
+<div class="py-4">
+<h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight text-left">
+                    Why are you rejecting this order?
+                </h2>
+<!-- Body Text -->
+<p class="text-text-main/80 dark:text-white/80 text-base font-normal leading-relaxed pt-2">
+                    Please select a reason to let the buyer know why their order cannot be fulfilled.
+                </p>
+</div>
+<!-- Radio List -->
+<div class="flex flex-col gap-3 py-2">
+<!-- Option 1: Out of stock -->
+<label class="group relative flex items-center gap-4 rounded-xl border border-solid border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 cursor-pointer transition-all hover:border-primary/40 dark:hover:border-primary/40 active:scale-[0.99]">
+<input checked="" class="custom-radio h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 focus:ring-offset-0 transition-all" name="rejection_reason" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-text-main dark:text-white text-sm font-medium leading-normal">Out of stock</p>
+</div>
+</label>
+<!-- Option 2: Delivery timeline -->
+<label class="group relative flex items-center gap-4 rounded-xl border border-solid border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 cursor-pointer transition-all hover:border-primary/40 dark:hover:border-primary/40 active:scale-[0.99]">
+<input class="custom-radio h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 focus:ring-offset-0 transition-all" name="rejection_reason" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-text-main dark:text-white text-sm font-medium leading-normal">Cannot meet delivery timeline</p>
+</div>
+</label>
+<!-- Option 3: Other -->
+<label class="group relative flex items-center gap-4 rounded-xl border border-solid border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 cursor-pointer transition-all hover:border-primary/40 dark:hover:border-primary/40 active:scale-[0.99]">
+<input class="custom-radio h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 focus:ring-offset-0 transition-all" name="rejection_reason" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-text-main dark:text-white text-sm font-medium leading-normal">Other</p>
+</div>
+</label>
+</div>
+<!-- Text Field -->
+<div class="mt-6 mb-4">
+<label class="flex flex-col w-full">
+<p class="text-text-main dark:text-white text-base font-medium leading-normal pb-3">Additional details</p>
+<textarea class="form-textarea flex w-full resize-none overflow-hidden rounded-xl text-text-main dark:text-white border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark focus:border-primary focus:ring-1 focus:ring-primary placeholder:text-text-secondary dark:placeholder:text-white/40 p-4 text-base font-normal leading-normal min-h-[140px] transition-colors" placeholder="Add a note for the buyer..."></textarea>
+</label>
+</div>
+<div class="h-24"></div> <!-- Spacer for fixed footer -->
+</main>
+<!-- Footer Action -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto p-4 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark pt-8 pb-6 z-10">
+<button class="w-full h-12 flex items-center justify-center rounded-xl bg-primary hover:bg-[#a82f17] active:bg-[#8f2814] text-white text-base font-bold tracking-wide transition-all duration-200 shadow-lg shadow-primary/20 active:scale-[0.98]">
+                Confirm Rejection
+            </button>
+</div>
+</div>
+</body></html>

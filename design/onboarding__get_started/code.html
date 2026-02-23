@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MadeNearby - Get Started</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec4913",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221510",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom map marker pulse effect without animation keywords as per strict rules, using static layers */
+        .map-marker-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-xl bg-background-light dark:bg-background-dark">
+<!-- Top App Bar (Minimal for Onboarding) -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<!-- Left placeholder for balance -->
+<div class="w-12"></div>
+<!-- Title/Logo area -->
+<h2 class="text-[#181311] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">MadeNearby</h2>
+<!-- Right action (Skip - usually hidden on last step, but kept structure for consistency) -->
+<div class="w-12"></div>
+</div>
+<!-- Spacer -->
+<div class="h-4"></div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-6">
+<!-- Map Visual with Heart -->
+<div class="relative w-full aspect-square max-w-[320px] mb-8">
+<!-- Map Background -->
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-full shadow-lg object-cover grayscale-[20%] sepia-[10%]" data-alt="Stylized map showing local city streets" data-location="Portland" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAl7IleMXAjA0Acwzlh1kZ_SES-PnOZo6VXzWXsm4gKG-o51x-Oh5p30ax52F3wGhD6rSshUCGbybLgsNI_7sgKEyEpTwp0ahUHwzq1OuHJeZUDHW-z63Pcj87UgR_RVOOfmlAW9gY9YzOmr7RFwitZzaXbA61OeQ4Bfdmp9TuHKLhHSBmPz3eOka9jMRMCdkHkZZ9GVxUfUDb__-RAakG88tq-CM5QPTq2EriZNxomxUGtpE-iQh_KXvblNFp24HZUOTXYKFTcHtdG");'>
+</div>
+<!-- Heart Overlay / Pin -->
+<div class="map-marker-container flex items-center justify-center">
+<!-- Outer ring simulating pulse/radius -->
+<div class="absolute w-24 h-24 bg-primary/20 rounded-full"></div>
+<div class="absolute w-16 h-16 bg-white dark:bg-background-dark rounded-full shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[32px] font-variation-settings-'FILL'1">favorite</span>
+</div>
+</div>
+<!-- Floating Avatar Badges (Decorative artisan connections) -->
+<div class="absolute top-[15%] left-[10%] w-10 h-10 rounded-full border-2 border-white dark:border-background-dark bg-gray-200 overflow-hidden shadow-sm">
+<div class="w-full h-full bg-center bg-cover" data-alt="Portrait of smiling young artisan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiig6FeBSPKU8ve6vulZ4Aq2wqOucJmLd5NDHL5ZMiFK_ZSyyeU5a4iosLILHTMjNa3DfNr0xZqXXirtLwR2VXkgTbbvqFJ2P7Sixg1nlbIqk5E7bgl0mIgUGn_xwcZwiCc0vtVZFj9Al6B-Pd-lFGNfa_8MfMwWluNkkI45aw5ai8rN8_1_zI-rxRvUQUpLOBUNEd1tAyOeIETYF4bvrjB7eTXx9YmKE97c93cs8pWi68G7sDlZ1DghrfOmCO8QyfSBqXtUmBXjHK");'></div>
+</div>
+<div class="absolute bottom-[20%] right-[5%] w-12 h-12 rounded-full border-2 border-white dark:border-background-dark bg-gray-200 overflow-hidden shadow-sm">
+<div class="w-full h-full bg-center bg-cover" data-alt="Portrait of senior craftsman" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8PIIV6N_hQXpQxOeGH75r9Y4YH4Vh4jiIrsVhqvPyosvf8svIpc2_qS7W4KJcDCjJJAl8uy3SN2O2qTzdly25QUGJ9tCZL5vqGrduv5k-f_MFSpATRcgfp-yQLkIK5aghIViuZgKG0AxbgUpAjX06nTKxxyKZ7wGyiR9xcfv0Qzc_Pl6vJx-s8vuTq2aEFtDPhK7n4RQ2k4rZJ_wpIxnbAPVL9kbdhXRZcwWmnZIOXyPc8736ONGPjQ28z1x7WqtpiVErtfHaZ5go");'></div>
+</div>
+<div class="absolute top-[25%] right-[15%] w-8 h-8 rounded-full border-2 border-white dark:border-background-dark bg-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-white text-[16px]">storefront</span>
+</div>
+</div>
+<!-- Text Content -->
+<div class="w-full max-w-[320px] text-center mb-8">
+<h1 class="text-[#181311] dark:text-white tracking-tight text-[32px] font-bold leading-tight pb-4">
+                    Start Supporting Local
+                </h1>
+<p class="text-[#181311]/70 dark:text-white/70 text-base font-normal leading-relaxed px-2">
+                    Join a community that values craftsmanship and sustainability. Connect with artisans right in your neighborhood.
+                </p>
+</div>
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-2 mb-8">
+<div class="h-2 w-2 rounded-full bg-[#e6dedb] dark:bg-white/20"></div>
+<div class="h-2 w-2 rounded-full bg-[#e6dedb] dark:bg-white/20"></div>
+<div class="h-2 w-2 rounded-full bg-[#e6dedb] dark:bg-white/20"></div>
+<div class="h-2 w-8 rounded-full bg-primary transition-all duration-300"></div>
+</div>
+<!-- Bottom Actions -->
+<div class="w-full px-4 pb-8">
+<button class="w-full flex items-center justify-center bg-primary text-white font-bold text-lg h-14 rounded-xl shadow-lg shadow-primary/30 active:scale-[0.98] transition-transform">
+                    Get Started
+                </button>
+<div class="mt-4 text-center">
+<button class="text-sm font-semibold text-[#181311]/60 dark:text-white/50 hover:text-primary transition-colors">
+                        Already have an account? Log in
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

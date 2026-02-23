@@ -1,0 +1,17 @@
+MadeNearby Splash Screen
+   ↓
+Onboarding: Discover Nearby Creators
+   ↓
+Onboarding: Seamless Experience
+   ↓
+Onboarding: Empower Your Community
+   ↓
+Onboarding: Start Supporting Local
+   ↓
+Login Screen
+   ├─ Login → Role-based Home
+   └─ Sign Up & Role Selection
+        ↓
+Sign Up & Role Selection
+   ├─ I am a Buyer  → Buyer Discovery Home
+   └─ I am an Artisan → Artisan Profile Setup

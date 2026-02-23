@@ -1,0 +1,27 @@
+// Common Routes
+/splash                     -> MadeNearbySplashScreen
+/onboarding-discover         -> OnboardingDiscoverCreators
+/onboarding-ordering         -> OnboardingSeamlessExperience
+/onboarding-support          -> OnboardingSupportLocal
+/onboarding-start            -> OnboardingGetStarted
+/login                       -> LoginScreen
+/signup-role                 -> SignUpRoleSelection
+
+// Buyer Routes
+/buyer/home                  -> BuyerDiscoveryHome
+/buyer/artisan-profile       -> ArtisanPublicProfile
+/buyer/product-details       -> ProductDetailsView
+/buyer/cart                  -> CartScreen
+/buyer/checkout              -> OrderSummaryCheckout
+/buyer/orders                -> BuyerOrderHistory
+/buyer/review                -> LeaveAReviewScreen
+/buyer/liked-art             -> LikedArtCollection
+/buyer/profile               -> BuyerProfileScreen
+
+// Artisan Routes
+/artisan/setup               -> ArtisanProfileSetup
+/artisan/dashboard           -> ArtisanManagementDashboard
+/artisan/add-product         -> AddNewProductForm
+/artisan/orders              -> ArtisanOrderManagement
+/artisan/reject-order        -> RejectionReasonForm
+/artisan/profile             -> ArtisanProfileScreen

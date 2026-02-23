@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Buyer Order History</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec6d13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221810",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-sm">
+<!-- TopAppBar -->
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 cursor-pointer text-[#181411] dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">My Orders</h2>
+</div>
+<!-- SegmentedButtons -->
+<div class="flex px-4 py-3 sticky top-[60px] z-10 bg-background-light dark:bg-background-dark">
+<div class="flex h-12 flex-1 items-center justify-center rounded-full bg-[#e8e4e1] dark:bg-[#3a2e26] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-[#5c4a3d] has-[:checked]:shadow-sm text-[#897261] dark:text-[#d0c0b0] has-[:checked]:text-[#181411] dark:has-[:checked]:text-white text-sm font-medium transition-all duration-200">
+<span class="truncate">Active</span>
+<input checked="" class="invisible w-0 absolute" name="order_filter" type="radio" value="Active"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-[#5c4a3d] has-[:checked]:shadow-sm text-[#897261] dark:text-[#d0c0b0] has-[:checked]:text-[#181411] dark:has-[:checked]:text-white text-sm font-medium transition-all duration-200">
+<span class="truncate">Past</span>
+<input class="invisible w-0 absolute" name="order_filter" type="radio" value="Past"/>
+</label>
+</div>
+</div>
+<!-- Orders List -->
+<div class="flex flex-col gap-3 px-4 py-2">
+<!-- Order Item 1 -->
+<div class="flex gap-4 bg-white dark:bg-[#2c221b] p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none hover:bg-gray-50 dark:hover:bg-[#362b23] transition-colors cursor-pointer border border-[#f0eeeb] dark:border-[#3a2e26]">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-[80px] h-[80px] shrink-0" data-alt="Handwoven wicker basket on table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMHUgHFUmoDApJ4SsOCs37UTgKvWogJ88do1GABq_EAqOKPRdt42mHiObxI6oLRb8kRrE2jlBrWVnhg6HLsZnOb-IHZldR8H9ABIiaJ6uVHOiFJajWNGIs18-k1rupdQ1Re0f6vhQ14LSIOzO4ZyzQ-PleBCdRHysUkPtgf4KUWvYUuiYDaGtlu-KqDnT9KZ06-XB0jIkkZr4cCZLNa1ySNwLRs8teKLGGrUye0ueaclBz16nemGsgK4J7dTkMd_b4xLS3cKGRlwEl");'></div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start mb-1">
+<p class="text-[#181411] dark:text-white text-base font-bold leading-tight">Handwoven Basket</p>
+<span class="inline-flex items-center rounded-full bg-green-100 dark:bg-green-900/40 px-2 py-0.5 text-xs font-medium text-green-800 dark:text-green-300 ring-1 ring-inset ring-green-600/20">Confirmed</span>
+</div>
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-normal">Order #84920 • $45.00</p>
+</div>
+<div class="flex justify-between items-end">
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-medium">Est. Delivery Oct 26</p>
+<span class="material-symbols-outlined text-[#897261] dark:text-[#a8988d] text-lg">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Order Item 2 -->
+<div class="flex gap-4 bg-white dark:bg-[#2c221b] p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none hover:bg-gray-50 dark:hover:bg-[#362b23] transition-colors cursor-pointer border border-[#f0eeeb] dark:border-[#3a2e26]">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-[80px] h-[80px] shrink-0" data-alt="Set of ceramic mugs on wood" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGVpXNAPR85ompe4SUMiy5Y-tMXyl8WdmN9dgIeM54YEIo0z-2uVMbCTxrLTLFSqpAxmdFG8ZE72Y-reqhGaUTRzilG9n98FX_69m4LOEn7h-pnvLOCi9RDoDyEOapm4pxS2KNGY6Ct8RnSX6J93sNDlTllUmsOaS9wcFhod6QsxlojrwMtT-jnpGOgC08DV1HI5VLvPH52Ae5XYvNnxJxWa-_vmzV_NY8mOLtq-tnR04j2b8W8k3nYE8F5HNDEjbROlcsR87xpATc");'></div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start mb-1">
+<p class="text-[#181411] dark:text-white text-base font-bold leading-tight">Ceramic Mug Set</p>
+<span class="inline-flex items-center rounded-full bg-yellow-100 dark:bg-yellow-900/40 px-2 py-0.5 text-xs font-medium text-yellow-800 dark:text-yellow-300 ring-1 ring-inset ring-yellow-600/20">In Transit</span>
+</div>
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-normal">Order #84102 • $32.50</p>
+</div>
+<div class="flex justify-between items-end">
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-medium">Arriving Tomorrow</p>
+<span class="material-symbols-outlined text-[#897261] dark:text-[#a8988d] text-lg">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Order Item 3 -->
+<div class="flex gap-4 bg-white dark:bg-[#2c221b] p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none hover:bg-gray-50 dark:hover:bg-[#362b23] transition-colors cursor-pointer border border-[#f0eeeb] dark:border-[#3a2e26]">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-[80px] h-[80px] shrink-0" data-alt="Wooden oak cutting board surface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBULRt6LM09fuqm6T3U8bvHV6ASGqU63jzdj8PzA2MVBxVKZVGRfGI3hSYqStElr6PshnfgIUm9vRaGXrV_4aYfjWS0TVqJWflQaWhhfAlwvqgaKii-QV-TIiZ9zpl2NFbyn217tYlRJT56c1dPLTEUnSWdwfLoZpcAmGw3fLi61ldoso86bCh8C0c1I29HVUkbrunZO8X1I8Hr0i8iDOAEfB_wzgJO7rxR_GBkvk8gnnv2Gp80E5Xzo0SWHv-bbskuD9T9Duj8FkZ1");'></div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start mb-1">
+<p class="text-[#181411] dark:text-white text-base font-bold leading-tight">Oak Cutting Board</p>
+<span class="inline-flex items-center rounded-full bg-blue-100 dark:bg-blue-900/40 px-2 py-0.5 text-xs font-medium text-blue-800 dark:text-blue-300 ring-1 ring-inset ring-blue-600/20">Processing</span>
+</div>
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-normal">Order #83991 • $68.00</p>
+</div>
+<div class="flex justify-between items-end">
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-medium">Placed Oct 24</p>
+<span class="material-symbols-outlined text-[#897261] dark:text-[#a8988d] text-lg">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="h-px bg-[#e6e2de] dark:bg-[#3a2e26] my-2"></div>
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-medium uppercase tracking-wider px-1 mb-2">Recent Delivery</p>
+<!-- Order Item 4 (Delivered) -->
+<div class="flex gap-4 bg-white dark:bg-[#2c221b] p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none hover:bg-gray-50 dark:hover:bg-[#362b23] transition-colors cursor-pointer border border-[#f0eeeb] dark:border-[#3a2e26] opacity-80 hover:opacity-100">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-[80px] h-[80px] shrink-0 grayscale-[50%]" data-alt="Linen napkins folded on table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOrLyLxm3RNTfDdProS2_I5VBsf5A_2GV-A0GFeUDrF8ZzpcBYVK2tQ5DT5oYK13rFWGlaKXC4DNH09dCrbpSQEwblSLNLJgBfvJSMgITsO8TzGeXuoM_fe-MIqsWU64mxZwCXk66wwoYHw0pVNWhXJ3AAG0tPtzBiIMhnNGYqklu-mfVNCVQF8ebtKtB4HVst_wDmFJtkc3TRfU__NZnr5gXxLQ5YFI01OtmnO00GRH4ZZhYLTc2UBqU2b8CqA6s_08S76Fyd4_Cj");'></div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start mb-1">
+<p class="text-[#181411] dark:text-white text-base font-bold leading-tight">Linen Napkins (Set of 4)</p>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-gray-800 px-2 py-0.5 text-xs font-medium text-gray-600 dark:text-gray-400 ring-1 ring-inset ring-gray-500/10">Delivered</span>
+</div>
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-normal">Order #83550 • $28.00</p>
+</div>
+<div class="flex justify-between items-end">
+<p class="text-[#897261] dark:text-[#a8988d] text-xs font-medium">Delivered Oct 20</p>
+<span class="material-symbols-outlined text-[#897261] dark:text-[#a8988d] text-lg">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="h-20 bg-transparent"></div>
+</div>
+</body></html>

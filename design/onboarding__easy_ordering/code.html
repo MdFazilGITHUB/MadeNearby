@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MadeNearby Onboarding</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec6d13",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221810",
+            "surface-light": "#ffffff",
+            "surface-dark": "#2c221b", 
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"],
+            "body": ["Noto Sans", "sans-serif"],
+          },
+          borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181411] dark:text-[#f8f7f6] font-display antialiased overflow-x-hidden transition-colors duration-300">
+<div class="relative flex h-full min-h-screen w-full flex-col justify-between max-w-md mx-auto shadow-none sm:shadow-xl sm:rounded-xl sm:my-8 sm:h-[844px] sm:max-h-[90vh] bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Top Section: Skip button (optional but good for UX) -->
+<div class="flex w-full justify-end px-6 pt-12 pb-2">
+<button class="text-sm font-medium text-primary/80 dark:text-primary hover:text-primary transition-colors">
+        Skip
+      </button>
+</div>
+<!-- Main Content Area -->
+<div class="flex flex-col items-center justify-start flex-grow w-full px-6 gap-8">
+<!-- Visual Graphic Area: Replacing HeaderImage with a CSS-based UI Graphic for "Tracking" -->
+<div class="w-full aspect-[4/5] max-h-[400px] relative flex items-center justify-center">
+<!-- Abstract Background Blob -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary/5 dark:from-primary/20 dark:to-transparent rounded-full blur-3xl scale-90"></div>
+<!-- Tracking UI Card -->
+<div class="relative w-full max-w-[320px] bg-surface-light dark:bg-surface-dark rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] p-6 overflow-hidden border border-[#e6e0db] dark:border-[#3d2e24]">
+<!-- Mock Map Header -->
+<div class="h-24 w-full bg-[#f0eee9] dark:bg-[#3d2e24] rounded-xl mb-6 relative overflow-hidden">
+<div class="absolute inset-0 opacity-30 bg-[url('https://placeholder.pics/svg/300')] bg-cover bg-center mix-blend-multiply dark:mix-blend-soft-light" data-alt="Abstract map background pattern"></div>
+<!-- Path Line on map -->
+<svg class="absolute inset-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 100 50">
+<path d="M 20 25 Q 50 10 80 30" fill="none" stroke="#ec6d13" stroke-dasharray="4 4" stroke-width="2"></path>
+<circle cx="20" cy="25" fill="#ec6d13" r="3"></circle>
+<circle cx="80" cy="30" fill="#ec6d13" r="3"></circle>
+</svg>
+<div class="absolute bottom-2 right-2 bg-white dark:bg-[#221810] px-2 py-1 rounded text-[10px] font-bold shadow-sm text-primary">
+              En Route
+            </div>
+</div>
+<!-- Timeline Items -->
+<div class="space-y-6 relative pl-2">
+<!-- Connecting Line -->
+<div class="absolute left-[15px] top-2 bottom-4 w-0.5 bg-[#e6e0db] dark:bg-[#4a3b32]"></div>
+<!-- Item 1: Completed -->
+<div class="relative flex items-center gap-4 z-10">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center shrink-0 shadow-sm border-2 border-white dark:border-[#2c221b]">
+<span class="material-symbols-outlined text-white text-[14px]">check</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-[#181411] dark:text-[#f8f7f6]">Order Placed</span>
+<span class="text-[10px] text-gray-500 dark:text-gray-400">9:41 AM · Artisan Accepted</span>
+</div>
+</div>
+<!-- Item 2: Active -->
+<div class="relative flex items-center gap-4 z-10">
+<div class="w-7 h-7 rounded-full bg-surface-light dark:bg-[#2c221b] border-2 border-primary flex items-center justify-center shrink-0 shadow-sm">
+<div class="w-2.5 h-2.5 bg-primary rounded-full animate-pulse"></div>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-primary">In Production</span>
+<span class="text-[11px] text-gray-500 dark:text-gray-400">Hand-crafting in progress...</span>
+</div>
+</div>
+<!-- Item 3: Pending -->
+<div class="relative flex items-center gap-4 z-10 opacity-50">
+<div class="w-7 h-7 rounded-full bg-[#f0eee9] dark:bg-[#3d2e24] border-2 border-transparent flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-gray-400 text-[14px]">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-medium text-[#181411] dark:text-[#f8f7f6]">Shipped</span>
+</div>
+</div>
+<!-- Item 4: Pending -->
+<div class="relative flex items-center gap-4 z-10 opacity-50">
+<div class="w-7 h-7 rounded-full bg-[#f0eee9] dark:bg-[#3d2e24] border-2 border-transparent flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-gray-400 text-[14px]">home_pin</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-medium text-[#181411] dark:text-[#f8f7f6]">Delivered</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col items-center">
+<h1 class="text-[#181411] dark:text-white tracking-tight text-[28px] sm:text-[32px] font-bold leading-tight px-4 text-center pb-3">
+          Seamless Experience
+        </h1>
+<p class="text-[#6b5d52] dark:text-[#a89c94] text-base font-normal leading-relaxed px-4 text-center max-w-xs">
+          Browse unique local goods and track your orders directly from the artisan's workshop to your doorstep.
+        </p>
+</div>
+</div>
+<!-- Bottom Navigation Area -->
+<div class="w-full flex flex-col items-center pb-8 pt-4 bg-background-light dark:bg-background-dark">
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-6">
+<div class="h-2 w-2 rounded-full bg-[#e6e0db] dark:bg-[#3d2e24] transition-colors"></div>
+<div class="h-2 w-8 rounded-full bg-primary transition-all duration-300"></div> <!-- Active indicator elongated -->
+<div class="h-2 w-2 rounded-full bg-[#e6e0db] dark:bg-[#3d2e24] transition-colors"></div>
+<div class="h-2 w-2 rounded-full bg-[#e6e0db] dark:bg-[#3d2e24] transition-colors"></div>
+</div>
+<!-- Main Action Button -->
+<div class="flex px-6 w-full mb-4">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-primary hover:bg-primary/90 active:scale-[0.98] transition-all text-white text-lg font-bold leading-normal tracking-wide shadow-lg shadow-primary/25">
+<span class="truncate">Next</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

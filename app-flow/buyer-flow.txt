@@ -1,0 +1,35 @@
+Buyer Discovery Home
+   ├─ Featured Artisans
+   ├─ Recently Added Products
+   │
+   ├─ Tap Artisan
+   │     ↓
+   │  Artisan Public Profile
+   │     ↓
+   │  Product Details View
+   │     ↓
+   │  Add to Cart
+   │     ↓
+   │  Order Summary & Checkout
+   │     ↓
+   │  Order Confirmed
+   │
+   ├─ Like Product
+   │     ↓
+   │  Liked Art Collection
+   │
+   └─ Bottom Navigation
+         ├─ Home → Buyer Discovery Home
+         ├─ Search → Buyer Discovery Home (Search Mode)
+         ├─ Orders
+         │     ↓
+         │  Buyer Order History
+         │     ├─ Active Orders
+         │     └─ Past Orders
+         │           ↓
+         │        Leave a Review Screen
+         │
+         └─ Profile
+               ├─ Liked Art Collection
+               ├─ Account Settings
+               └─ Logout

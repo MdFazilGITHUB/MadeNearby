@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding: Support Local</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec6d13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221810",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-background-dark dark:text-background-light font-display antialiased flex flex-col min-h-screen overflow-x-hidden selection:bg-primary/30">
+<!-- Main Container -->
+<div class="relative flex flex-col h-full min-h-screen w-full max-w-md mx-auto bg-background-light dark:bg-background-dark">
+<!-- Top Navigation / Skip -->
+<div class="flex w-full items-center justify-end px-6 py-6 z-10">
+<button class="text-sm font-bold text-background-dark/50 dark:text-background-light/50 hover:text-primary dark:hover:text-primary transition-colors">
+                Skip
+            </button>
+</div>
+<!-- Scrollable Content Area -->
+<div class="flex-1 flex flex-col items-center justify-start px-6 pt-2 pb-6">
+<!-- Hero Illustration/Image -->
+<!-- Adapted from ImageGrid to be a single feature image -->
+<div class="w-full relative mb-10 mt-4 group/image">
+<div class="absolute inset-0 bg-primary/20 rounded-[2rem] transform rotate-3 scale-[0.98] transition-transform duration-500 group-hover/image:rotate-6"></div>
+<div class="relative w-full aspect-[4/5] sm:aspect-square bg-center bg-no-repeat bg-cover rounded-[2rem] shadow-xl overflow-hidden" data-alt="Illustration of a warm community market with local artisans selling handmade pottery and plants" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAznsI0kOc8b_8LrMtfE2Cwo8lST_ybzMoTV9lAJB3yXJx1YWJge51fFqWQjM5SLSNZCrcduGuEVlB9qOlgGlQUtil319d6n4wHH3EsGb_u6MxDavVBnfp6MHxy7Yi55dxKWYff_3Cj80S20OfrQfU197-OjXzu-_JbBa8xWIPadfsJGYB3AbdcUnI9qx3-Npu8-vRmdrvh9GOX1bAFlLwDIc4uA9GyH120c_OVpGa7s2l64lYl4yW-TiUqf2PrIJxXTH6DOJ_6XxbW");'>
+<!-- Overlay gradient for depth -->
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/40 to-transparent"></div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col gap-4 text-center w-full max-w-xs mx-auto">
+<h1 class="text-background-dark dark:text-white tracking-tight text-[32px] font-extrabold leading-[1.15]">
+                    Empower Your <span class="text-primary">Community</span>
+</h1>
+<p class="text-background-dark/70 dark:text-background-light/70 text-base font-medium leading-relaxed">
+                    Every purchase directly supports local artisans and helps reduce environmental impact with sustainable, nearby shipping.
+                </p>
+</div>
+</div>
+<!-- Fixed Bottom Area -->
+<div class="w-full px-6 pb-8 pt-4 bg-background-light dark:bg-background-dark">
+<div class="flex flex-col gap-8 items-center">
+<!-- Page Indicators -->
+<!-- Adapted to show step 3 of 4 active -->
+<div class="flex flex-row items-center justify-center gap-3">
+<div class="h-2.5 w-2.5 rounded-full bg-primary/20 dark:bg-white/20"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-primary/20 dark:bg-white/20"></div>
+<!-- Active Indicator -->
+<div class="h-2.5 w-8 rounded-full bg-primary transition-all duration-300"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-primary/20 dark:bg-white/20"></div>
+</div>
+<!-- Action Button -->
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 bg-primary text-white text-lg font-bold leading-normal tracking-wide hover:bg-primary/90 hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg shadow-primary/20">
+<span class="mr-2">Next</span>
+<span class="material-symbols-outlined text-[20px] font-bold">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

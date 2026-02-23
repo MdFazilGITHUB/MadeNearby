@@ -1,0 +1,36 @@
+Artisan Profile Setup
+   ↓
+Artisan Management Dashboard
+   ├─ Sales Overview
+   ├─ Active Orders
+   ├─ Quick Actions
+   │
+   ├─ Add Product
+   │     ↓
+   │  Add New Product Form
+   │     ├─ Upload Photos
+   │     ├─ Product Name
+   │     ├─ Price
+   │     ├─ Description
+   │     ├─ Category
+   │     └─ Publish Product
+   │
+   ├─ Order Management
+   │     ↓
+   │  Artisan Order Management
+   │     ├─ Accept Order
+   │     │     ↓
+   │     │  Order Status Updates
+   │     │     (Preparing → Ready for Pickup)
+   │     │
+   │     └─ Reject Order
+   │           ↓
+   │        Rejection Reason Form
+   │           ├─ Out of Stock
+   │           ├─ Cannot Meet Delivery Timeline
+   │           └─ Other + Note
+   │
+   └─ Profile
+         ├─ Artisan Public Profile (Preview)
+         ├─ Store Settings
+         └─ Logout

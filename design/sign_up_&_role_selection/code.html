@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MadeNearby - Sign Up</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec6d13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221810",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display antialiased text-[#181411] dark:text-[#f4f2f0]">
+<div class="relative flex h-full w-full flex-col group/design-root overflow-x-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-sm min-h-screen">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<button class="text-[#181411] dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">
+                Join MadeNearby
+            </h2>
+</div>
+<!-- Main Content -->
+<div class="flex-1 flex flex-col px-4 pt-4 pb-8">
+<!-- Role Selection Headline -->
+<h1 class="text-[#181411] dark:text-white tracking-tight text-[28px] font-bold leading-tight text-left mb-6">
+                Choose your role
+            </h1>
+<!-- Role Selection Cards -->
+<div class="flex gap-4 mb-8">
+<!-- Buyer Card -->
+<button class="group relative flex flex-1 flex-col items-center justify-center p-4 h-32 rounded-2xl bg-white dark:bg-[#2f221a] border-2 border-primary/10 hover:border-primary active:border-primary transition-all shadow-sm">
+<div class="mb-2 p-2 bg-primary/10 rounded-full text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">shopping_bag</span>
+</div>
+<span class="text-base font-bold text-[#181411] dark:text-white">I am a Buyer</span>
+<div class="absolute top-3 right-3 opacity-0 group-focus-within:opacity-100 transition-opacity text-primary">
+<span class="material-symbols-outlined filled">check_circle</span>
+</div>
+</button>
+<!-- Artisan Card -->
+<button class="group relative flex flex-1 flex-col items-center justify-center p-4 h-32 rounded-2xl bg-white dark:bg-[#2f221a] border-2 border-transparent hover:border-primary active:border-primary transition-all shadow-sm">
+<div class="mb-2 p-2 bg-[#f4f2f0] dark:bg-white/10 rounded-full text-[#897261] dark:text-[#a8907d] group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">storefront</span>
+</div>
+<span class="text-base font-bold text-[#897261] dark:text-[#a8907d] group-hover:text-[#181411] dark:group-hover:text-white transition-colors">I am an Artisan</span>
+</button>
+</div>
+<!-- Form Headline -->
+<h2 class="text-[#181411] dark:text-white tracking-tight text-xl font-bold leading-tight text-left mb-4">
+                Create Account
+            </h2>
+<!-- Input Fields -->
+<div class="flex flex-col gap-4 mb-8">
+<label class="flex flex-col flex-1">
+<span class="text-[#181411] dark:text-[#e6e0db] text-sm font-medium leading-normal pb-2 ml-1">Full Name</span>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#181411] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-[#2f221a] h-14 placeholder:text-[#897261] dark:placeholder:text-[#6b584a] px-4 text-base font-normal leading-normal shadow-sm" placeholder="e.g. Jane Doe" value=""/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 text-[#897261] dark:text-[#6b584a] pointer-events-none">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+</div>
+</label>
+<label class="flex flex-col flex-1">
+<span class="text-[#181411] dark:text-[#e6e0db] text-sm font-medium leading-normal pb-2 ml-1">Email Address</span>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#181411] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-[#2f221a] h-14 placeholder:text-[#897261] dark:placeholder:text-[#6b584a] px-4 text-base font-normal leading-normal shadow-sm" placeholder="name@example.com" type="email" value=""/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 text-[#897261] dark:text-[#6b584a] pointer-events-none">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+</div>
+</label>
+<label class="flex flex-col flex-1">
+<span class="text-[#181411] dark:text-[#e6e0db] text-sm font-medium leading-normal pb-2 ml-1">Password</span>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#181411] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-[#2f221a] h-14 placeholder:text-[#897261] dark:placeholder:text-[#6b584a] px-4 text-base font-normal leading-normal shadow-sm" placeholder="Create a password" type="password" value=""/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-[#897261] dark:text-[#6b584a] hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</label>
+</div>
+<!-- CTA Button -->
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-primary hover:bg-primary/90 text-white text-lg font-bold leading-normal tracking-[0.015em] shadow-md hover:shadow-lg transition-all mb-8">
+<span class="truncate">Create Account</span>
+</button>
+<!-- Social Login -->
+<div class="flex flex-col items-center gap-4">
+<div class="relative w-full text-center">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-[#e6e0db] dark:border-[#3e2d23]"></div>
+</div>
+<span class="relative bg-background-light dark:bg-background-dark px-4 text-sm text-[#897261] dark:text-[#a8907d]">or continue with</span>
+</div>
+<div class="flex gap-4 w-full justify-center mt-2">
+<!-- Apple -->
+<button class="flex items-center justify-center w-16 h-14 rounded-2xl bg-white dark:bg-[#2f221a] border border-[#e6e0db] dark:border-transparent shadow-sm hover:bg-gray-50 dark:hover:bg-[#3a2a20] transition-colors">
+<!-- Simplified Apple Icon via Material Symbol as placeholder or SVG -->
+<svg class="h-6 w-6 text-[#181411] dark:text-white fill-current" role="img" viewbox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+</button>
+<!-- Google -->
+<button class="flex items-center justify-center w-16 h-14 rounded-2xl bg-white dark:bg-[#2f221a] border border-[#e6e0db] dark:border-transparent shadow-sm hover:bg-gray-50 dark:hover:bg-[#3a2a20] transition-colors">
+<svg class="h-6 w-6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path></svg>
+</button>
+<!-- Apple (using generic icon for example) -->
+<button class="flex items-center justify-center w-16 h-14 rounded-2xl bg-white dark:bg-[#2f221a] border border-[#e6e0db] dark:border-transparent shadow-sm hover:bg-gray-50 dark:hover:bg-[#3a2a20] transition-colors">
+<svg class="h-6 w-6 text-[#181411] dark:text-white fill-current" viewbox="0 0 24 24"><path d="M17.05 20.28c-.98.95-2.05.88-3.08.35-1.09-.56-2.09-.48-3.08.35-1.04.86-2.17.94-3.15-.07-3.95-4.12-3.17-10.74 2.6-11.23 1.34-.11 2.39.54 3.2.54.74 0 2.06-.63 3.43-.51 1.3.11 2.45.69 3.06 1.76-2.58 1.5-2.14 5.31.39 6.43-.59 1.6-1.39 3.05-2.35 4.09l-.42.47-.59-.18zm-2.1-13.6c.44-2.19 2.25-3.6 4.21-3.68.17 2.24-1.9 4.09-4.21 3.68z"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>
